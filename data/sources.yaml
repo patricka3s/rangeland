@@ -295,10 +295,18 @@
   url: https://pascocofl.portal.civicclerk.com/event/1936/agenda
 
 - id: pasco-bcc-2026-10-06-minutes
-  title: 'Board of County Commissioners meeting, 6 October 2026: Miscellaneous Business, Commissioners Starkey and Yeager on the Rangeland Boulevard workshop and study (annotated minutes, pages 11 and 12)'
+  title: 'Board of County Commissioners meeting, 6 October 2026: Miscellaneous Business, Commissioners Starkey and Yeager on the Rangeland Boulevard workshop and study (final minutes, pages 10 and 11)'
   publisher: Pasco County
   date: '2026-10-06'
-  url: https://pascocofl.portal.civicclerk.com/event/2958/agenda
+  url: https://pascocofl.portal.civicclerk.com/event/2961/agenda
+  note: 'The final minutes ("BCC 10-06-2026 - FINAL") are attached to consent item C11 (CO27-0113) of the 17 November 2026 meeting, linked here. The annotated minutes first posted with the 6 October meeting (event 2958) had the same wording on pages 11 and 12.'
+
+- id: pasco-bcc-2026-11-17-budget
+  title: 'Board of County Commissioners meeting, 17 November 2026: item R77, Board Direction on Adjustments to Fiscal Year 2027 Budget (OMB27-0002). Attachment "OMB27-0002 Footlocker Recommendation Budget Strategy Packet", page 1 and page 6 ("Transportation Capital improvement Program - On Hold"); minutes, page 17'
+  publisher: Pasco County
+  date: '2026-11-17'
+  url: https://pascocofl.portal.civicclerk.com/event/2961/agenda
+  note: 'The minutes record "The item was for information only." No vote.'
 
 # ---- Transportation Regional Incentive Program (TRIP) 2026 project priorities
 
@@ -319,6 +327,12 @@
   publisher: Pasco Metropolitan Planning Organization
   date: '2026-09-01'
   url: https://pascocofl.portal.civicclerk.com/event/2971/agenda
+
+- id: mpo-board-2026-08-20-minutes
+  title: 'MPO Board meeting, 20 August 2026: minutes, item 8, TRIP 2026 Project Priorities (MPO26-0179) (minutes page 5, as printed in the 8 October 2026 MPO Board agenda, item 1, MPO27-0050)'
+  publisher: Pasco Metropolitan Planning Organization
+  date: '2026-08-20'
+  url: https://pascocofl.portal.civicclerk.com/event/1818/agenda
 
 # ---- FDOT traffic counts (state roads and some county roads)
 

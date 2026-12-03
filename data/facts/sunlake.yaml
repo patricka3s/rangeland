@@ -205,6 +205,30 @@
   decimals: 1
   note: 'The FY 2027-2030 and future-funding columns on this row are $0.'
 
+- id: sunlake.funding.on-hold.ad-valorem
+  statement: 'Listed as "On Hold" in the 17 November 2026 budget item, Sunlake Bl (Center Village Dr to S of Appenzeller Blvd), ad valorem total'
+  value: 24.15
+  unit: USD million
+  source: pasco-bcc-2026-11-17-budget
+  location: "Attachment page 6, 'Transportation Capital improvement Program - On Hold', row 'Sunlake Bl (Center Village Dr to S of Appenzeller Blvd)', column 'Ad Valorem'"
+  as_of: '2026-11-17'
+  status: current
+  ai_checked: '2026-12-03'
+  decimals: 2
+  note: 'By year: FY 2027 none; FY 2028 $16,324,000; FY 2029 $7,826,000; nothing later. The minutes record the item as for information only. The row is named differently from the FY 2026 capital plan''s lines for this road, and the table does not say how they relate.'
+
+- id: sunlake.funding.on-hold.non-ad-valorem
+  statement: 'Listed as "On Hold" in the 17 November 2026 budget item, Sunlake Bl (Center Village Dr to S of Appenzeller Blvd), non ad valorem total'
+  value: 4.645
+  unit: USD million
+  source: pasco-bcc-2026-11-17-budget
+  location: "Attachment page 6, 'Transportation Capital improvement Program - On Hold', row 'Sunlake Bl (Center Village Dr to S of Appenzeller Blvd)', column 'Non Ad Valorem'"
+  as_of: '2026-11-17'
+  status: current
+  ai_checked: '2026-12-03'
+  decimals: 3
+  note: 'By year: FY 2027 $4,645,000; nothing later. The minutes record the item as for information only. The row is named differently from the FY 2026 capital plan''s lines for this road, and the table does not say how they relate.'
+
 # ---- Added 29 Sep 2026: the funded years the card typed in by hand
 
 - id: sunlake.schedule.south.design-funded

@@ -209,6 +209,14 @@
   detail: 'The minutes (printed in the 30 September packet) record a motion to approve that "passed unanimously by voice vote."'
   source: mpo-tac-2026-08-05-minutes
 
+- id: trip-board-0820
+  date: '2026-08-20'
+  project: [rangeland, sunlake]
+  type: meeting
+  title: 'MPO Board meeting: the 2026 TRIP priorities (item 8) are presented; no quorum, no action'
+  detail: 'The minutes (printed in the 8 October packet) record that staff "used a PowerPoint presentation to review the item" and that "Discussion was held regarding requested funding and funding that had been received." They then record: "A quorum was not present. No action was taken."'
+  source: mpo-board-2026-08-20-minutes
+
 - id: trip-board-agenda
   date: '2026-09-01'
   project: [rangeland, sunlake]
@@ -270,6 +278,15 @@
   title: 'Commission meeting: two commissioners speak about the Rangeland Blvd workshop and study'
   detail: 'Under Miscellaneous Business the minutes record, for Commissioner Starkey (District 3): "She displayed pictures and spoke regarding the Rangeland Boulevard workshop, Staff, questions, and a video." For Commissioner Yeager (District 4): "She displayed pictures and spoke regarding the Rangeland Boulevard study, the set-up, the turnout, and citizen votes." The minutes record no vote on either.'
   source: pasco-bcc-2026-10-06-minutes
+
+- id: bcc-1117-on-hold
+  date: '2026-11-17'
+  project: [rangeland, sunlake]
+  type: meeting
+  title: 'Commission meeting: a budget item lists Rangeland Blvd and Sunlake Blvd capital money as "On Hold"'
+  detail: 'Item R77, "Board Direction on Adjustments to Fiscal Year 2027 Budget". Its attachment lists spending "On Hold Until November Election Results", including a "Transportation Capital improvement Program - On Hold" table with rows for Rangeland Bl (Cattle Gap Trl to Bexley Village Dr) and Sunlake Bl (Center Village Dr to S of Appenzeller Blvd). The minutes record "The item was for information only." No vote.'
+  source: pasco-bcc-2026-11-17-budget
+  facts: [rangeland.funding.on-hold.ad-valorem, rangeland.funding.on-hold.non-ad-valorem, sunlake.funding.on-hold.ad-valorem, sunlake.funding.on-hold.non-ad-valorem]
 
 - id: rl-study-complete
   date: '2026-10'
