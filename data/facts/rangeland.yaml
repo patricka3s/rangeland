@@ -1568,6 +1568,30 @@
   verified: '2026-09-29'
   decimals: 1
 
+- id: rangeland.funding.on-hold.ad-valorem
+  statement: 'Listed as "On Hold" in the 17 November 2026 budget item, Rangeland Bl (Cattle Gap Trl to Bexley Village Dr), ad valorem total'
+  value: 92.5
+  unit: USD million
+  source: pasco-bcc-2026-11-17-budget
+  location: "Attachment page 6, 'Transportation Capital improvement Program - On Hold', row 'Rangeland Bl (Cattle Gap Trl to Bexley Village Dr)', column 'Ad Valorem'"
+  as_of: '2026-11-17'
+  status: current
+  ai_checked: '2026-12-03'
+  decimals: 1
+  note: 'By year: FY 2027 $3,000,000; FY 2028 $2,500,000; FY 2029 $2,000,000; FY 2030 none; FY 2031 $38,000,000; future $47,000,000. The minutes record the item as for information only. The row is named differently from the FY 2026 capital plan''s lines for this road, and the table does not say how they relate.'
+
+- id: rangeland.funding.on-hold.non-ad-valorem
+  statement: 'Listed as "On Hold" in the 17 November 2026 budget item, Rangeland Bl (Cattle Gap Trl to Bexley Village Dr), non ad valorem total'
+  value: 90.5
+  unit: USD million
+  source: pasco-bcc-2026-11-17-budget
+  location: "Attachment page 6, 'Transportation Capital improvement Program - On Hold', row 'Rangeland Bl (Cattle Gap Trl to Bexley Village Dr)', column 'Non Ad Valorem'"
+  as_of: '2026-11-17'
+  status: current
+  ai_checked: '2026-12-03'
+  decimals: 1
+  note: 'By year: FY 2027 $5,000,000; FY 2028 $7,000,000; FY 2029 $15,500,000; FY 2030 none; FY 2031 $18,900,000; future $44,100,000. The minutes record the item as for information only. The row is named differently from the FY 2026 capital plan''s lines for this road, and the table does not say how they relate.'
+
 
 # ---- Related studies
 

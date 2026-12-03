@@ -271,6 +271,15 @@
   detail: 'Under Miscellaneous Business the minutes record, for Commissioner Starkey (District 3): "She displayed pictures and spoke regarding the Rangeland Boulevard workshop, Staff, questions, and a video." For Commissioner Yeager (District 4): "She displayed pictures and spoke regarding the Rangeland Boulevard study, the set-up, the turnout, and citizen votes." The minutes record no vote on either.'
   source: pasco-bcc-2026-10-06-minutes
 
+- id: bcc-1117-on-hold
+  date: '2026-11-17'
+  project: [rangeland, sunlake]
+  type: meeting
+  title: 'Commission meeting: a budget item lists Rangeland Blvd and Sunlake Blvd capital money as "On Hold"'
+  detail: 'Item R77, "Board Direction on Adjustments to Fiscal Year 2027 Budget". Its attachment lists spending "On Hold Until November Election Results", including a "Transportation Capital improvement Program - On Hold" table with rows for Rangeland Bl (Cattle Gap Trl to Bexley Village Dr) and Sunlake Bl (Center Village Dr to S of Appenzeller Blvd). The minutes record "The item was for information only." No vote.'
+  source: pasco-bcc-2026-11-17-budget
+  facts: [rangeland.funding.on-hold.ad-valorem, rangeland.funding.on-hold.non-ad-valorem, sunlake.funding.on-hold.ad-valorem, sunlake.funding.on-hold.non-ad-valorem]
+
 - id: rl-study-complete
   date: '2026-10'
   when: Fall 2026
